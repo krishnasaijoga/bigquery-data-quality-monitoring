@@ -23,6 +23,7 @@ VALID_EVENT_TYPES = [
     "logout",
 ]
 
+
 EVENT_PAGE_MAPPING = {
     "login": "/login",
     "page_view": "/home",
